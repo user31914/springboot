@@ -1,0 +1,11 @@
+cartoon:
+  cat:
+    name: "小花"
+    age: 22
+  mouse:
+    name: "小橙"
+    age: 22
+spring:
+  redis:
+    host: localhost
+    port: 6379

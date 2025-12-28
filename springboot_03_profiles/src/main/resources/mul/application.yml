@@ -1,0 +1,6 @@
+
+#公共配置
+spring:
+  profiles:
+    active: dev
+

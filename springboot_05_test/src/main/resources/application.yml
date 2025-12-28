@@ -1,0 +1,27 @@
+test:
+  prop: value
+spring:
+  datasource:
+    druid:
+      url: jdbc:mysql://localhost:3306/ssm_db?serverTimezone=GMT%2B8&useSSL=false
+      driver-class-name: com.mysql.cj.jdbc.Driver
+      username: root
+      password: 123456
+
+mybatis-plus:
+  global-config:
+    db-config:
+      table-prefix: table_
+      id-type: auto
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+
+testcase:
+  bookcase:
+    id: ${random.int}
+    id2: ${random.int(10,20)} #10-20之间的整数
+    name: ${random.value}
+    type: ${random.int(10)} #10以内的整数
+    uuid: ${random.uuid}
+    publishTime: ${random.long}

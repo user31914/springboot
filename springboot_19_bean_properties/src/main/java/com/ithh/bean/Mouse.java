@@ -1,0 +1,10 @@
+package com.ithh.bean;
+
+import lombok.Data;
+
+@Data
+public class Mouse {
+    private String name;
+    private int age;
+}
+

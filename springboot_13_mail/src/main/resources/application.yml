@@ -1,0 +1,26 @@
+spring:
+  mail:
+    # 基础配置
+    host: smtp.126.com
+    port: 465
+    username: ithh888888@126.com
+    password: EK48JCxBiqZYpKcZ  #qq授权密码 dgqzcglctodtbfca # 确认是QQ邮箱授权码（不是登录密码）
+    default-encoding: UTF-8
+
+
+    protocol: smtps # 关键：465端口必须指定smtps协议（而非默认smtp）
+    # 核心：properties 必须嵌套在 spring.mail 下
+    properties:
+      mail:
+        smtp:
+          auth: true # 开启认证（必须）
+          starttls:
+            enable: true
+            required: true
+        smtps: # 适配465端口的smtps协议配置
+          ssl:
+            enable: true
+          socketFactory:
+            class: javax.net.ssl.SSLSocketFactory # 强制SSL套接字工厂
+            port: 465
+

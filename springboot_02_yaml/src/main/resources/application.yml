@@ -1,0 +1,61 @@
+country: china
+province: beijing
+city: beijing
+
+port: 80
+party: true
+birthday: 1949-10-01
+
+users:
+  name: csn
+  age: 20
+
+user2:
+  name: ithh
+  age: 20
+
+likes:
+  - game
+  - music
+  - food
+
+likes2: [game,music,food]
+
+users1:
+  - name: lisi
+    age: 18
+  - name: wangwu
+    age: 20
+
+
+users2:
+  -
+    name: zhangsan
+    age: 18
+  -
+    name: lisi
+    age: 20
+  -
+    name: wangwu
+    age: 25
+server:
+  port: 8888
+
+
+
+baseDir: /usr/local/fire
+
+center:
+  data: ${baseDir}/data
+  tmpDir: ${baseDir}/tmp
+  logDir: ${baseDir}/log
+  msgDir: ${baseDir}/msgDir
+
+
+lesson: "Spring\tboot\nlesson"
+
+datasource:
+  url: jdbc:mysql://localhost:3306/mybatis?serverTimezone=GMT%2B8&useSSL=false
+  driver: com.mysql.cj.jdbc.Driver
+  username: root
+  password: 123456

@@ -1,0 +1,11 @@
+server:
+  ip: 192.168.0.1
+  port: 8080
+  timeout: 60
+  serverTimeout: 3
+  dataSize: 10
+
+
+datasource:
+  driverClassName: com.mysql.cj.jdbc.Driver111
+  password: "0127"

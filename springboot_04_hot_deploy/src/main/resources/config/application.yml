@@ -1,0 +1,23 @@
+#配置端口号
+server:
+  port: 81
+
+#配置数据源
+#spring:
+#  datasource:
+#    druid:
+#      url: jdbc:mysql://localhost:3306/ssm_db?serverTimezone=GMT%2B8&useSSL=false
+#      driver-class-name: com.mysql.cj.jdbc.Driver
+#      username: root
+#      password: 123456
+
+#配置表前缀
+#配置id自增
+#配置mybatis plus日志
+#mybatis-plus:
+#  global-config:
+#    db-config:
+#      table-prefix: table_
+#      id-type: auto
+#  configuration:
+#    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
